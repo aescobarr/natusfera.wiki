@@ -4,4 +4,3 @@
 
 * Change "processing" logo
 * Change "iNaturalist Android app" tag on observations
-* Change "Drag shapefiles here" text
