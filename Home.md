@@ -2,5 +2,7 @@
 
 ## Pending tasks:
 
-* Change "processing" logo
-* Change "iNaturalist Android app" tag on observations
+* Language selector in home page
+* Show inat observations in home map
+* Change home page grid behaviour
+* Add wiki pages /about /help etc
